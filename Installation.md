@@ -5,7 +5,7 @@
 ## Première installation
 
 1. Depuis la [dernière version stable](https://github.com/mathmart-AI/Sentinel/releases/latest), ouvrir **Assets** et choisir **Sentinel-Setup-X.Y.Z-x64.exe**. Le ZIP Windows contient ce même installateur : extraire d’abord le ZIP. Les liens *Source code* ne contiennent pas le Setup.
-2. Comparer le résultat de `Get-FileHash .\Sentinel-Setup-X.Y.Z-x64.exe -Algorithm SHA256` avec **SHA256SUMS.txt** en remplaçant X.Y.Z par la version téléchargée. En cas de différence arrêter. La provenance GitHub est distincte d’une signature de l’éditeur Windows : la 5.7 peut indiquer « Éditeur inconnu ». Ne pas désactiver les protections.
+2. Comparer le résultat de `Get-FileHash .\Sentinel-Setup-X.Y.Z-x64.exe -Algorithm SHA256` avec **SHA256SUMS.txt** en remplaçant X.Y.Z par la version téléchargée. En cas de différence arrêter. La provenance GitHub est distincte d’une signature de l’éditeur Windows : Windows peut indiquer « Éditeur inconnu ». Ne pas désactiver les protections.
 3. Fermer Sentinel si nécessaire, installer puis cocher l’ouverture de Sentinel à la fin de l’assistant. Le Setup seul ne lance aucun nettoyage.
 4. Lancer **Vue d’ensemble → Lancer le bilan**. Une autorisation Windows permet de réutiliser les droits pendant la session. Si elle est refusée, les fonctions disponibles en lecture restent accessibles.
 
@@ -14,8 +14,12 @@
 | Que mettre à jour ? | Quand ? | Action |
 | --- | --- | --- |
 | Sentinel | Au démarrage, ou sur demande via **Mises à jour → Vérifier la version de Sentinel** | Accepter la proposition ou choisir **Plus tard**. Le Setup vérifié relance Sentinel à la fin d’une mise à niveau intégrée réussie. |
-| Catalogue des logiciels et pilotes | À l’ouverture et toutes les six heures en 5.7 | Rafraîchissement des fiches signées, sans installation de logiciel ni de pilote. |
+| Catalogue des logiciels et pilotes | À l’ouverture et toutes les six heures depuis la 5.7 | Rafraîchissement des fiches signées, sans installation de logiciel ni de pilote. |
 | Windows, applications et pilotes du PC | Sur demande dans **Mises à jour** | **Actualiser**, puis **Tout mettre à jour** ou **Installer la sélection**. Vérifier la liste et les accords. |
+
+Ouvrez Sentinel normalement depuis son raccourci, sans « Exécuter en tant qu’administrateur ». L’assistant de maintenance peut demander des droits pour la session. Le Setup peut nécessiter une autorisation Windows distincte.
+
+Depuis la 5.7, il n’est pas nécessaire d’installer chaque version intermédiaire : vérifiez la version de Sentinel puis acceptez la dernière stable. Les préversions ne sont pas proposées automatiquement. Si vous préférez installer manuellement, utilisez le Setup et vérifiez ses [empreintes et sa provenance](https://github.com/mathmart-AI/Sentinel/blob/main/docs/publication.md).
 
 Une nouvelle version stable n’est pas une notification instantanée vers un PC déjà ouvert. Une application à jour peut encore avoir un catalogue temporairement inaccessible, et inversement.
 

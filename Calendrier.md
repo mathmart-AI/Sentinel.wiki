@@ -1,17 +1,17 @@
 # Calendrier indicatif de Sentinel
 
-Ces lots sont **proposés**. Seules les [versions publiées](https://github.com/mathmart-AI/Sentinel/releases) décrivent les fonctions effectivement disponibles au téléchargement.
+Les fenêtres initiales sont conservées pour référence. Les liens **Stable** signalent les étapes livrées en avance. Seules les [versions publiées](https://github.com/mathmart-AI/Sentinel/releases) décrivent les fonctions effectivement disponibles au téléchargement.
 
 | Étape | Fenêtre 2027, dates incluses | Suivi |
 | --- | --- | --- |
-| [5.8 · Stockage et espace disque](https://github.com/mathmart-AI/Sentinel/issues/1) | 04/01 → 12/02 | [Jalon 5.8](https://github.com/mathmart-AI/Sentinel/milestone/1) |
-| [5.9 · Nettoyage ciblé](https://github.com/mathmart-AI/Sentinel/issues/2) | 15/02 → 12/03 | [Jalon 5.9](https://github.com/mathmart-AI/Sentinel/milestone/2) |
-| [6.0 · Applications et désinstallation](https://github.com/mathmart-AI/Sentinel/issues/3) | 15/03 → 16/04 | [Jalon 6.0](https://github.com/mathmart-AI/Sentinel/milestone/3) |
+| [5.8 · Stockage et espace disque](https://github.com/mathmart-AI/Sentinel/issues/1) | 04/01 → 12/02 | [Jalon 5.8](https://github.com/mathmart-AI/Sentinel/milestone/1) · [Stable 5.8.0](https://github.com/mathmart-AI/Sentinel/releases/tag/v5.8.0) |
+| [5.9 · Nettoyage ciblé](https://github.com/mathmart-AI/Sentinel/issues/2) | 15/02 → 12/03 | [Jalon 5.9](https://github.com/mathmart-AI/Sentinel/milestone/2) · [Stable 5.9.0](https://github.com/mathmart-AI/Sentinel/releases/tag/v5.9.0) |
+| [6.0 · Applications et désinstallation](https://github.com/mathmart-AI/Sentinel/issues/3) | 15/03 → 16/04 | [Jalon 6.0](https://github.com/mathmart-AI/Sentinel/milestone/3) · [Stable 6.0.0](https://github.com/mathmart-AI/Sentinel/releases/tag/v6.0.0) |
 | [6.1 · Moniteur matériel](https://github.com/mathmart-AI/Sentinel/issues/4) | 19/04 → 21/05 | [Jalon 6.1](https://github.com/mathmart-AI/Sentinel/milestone/4) |
 | [6.2 · Jeu et performances mesurées](https://github.com/mathmart-AI/Sentinel/issues/5) | 24/05 → 25/06 | [Jalon 6.2](https://github.com/mathmart-AI/Sentinel/milestone/5) |
 | [6.3 · Chronologie et restauration](https://github.com/mathmart-AI/Sentinel/issues/6) | 28/06 → 23/07 | [Jalon 6.3](https://github.com/mathmart-AI/Sentinel/milestone/6) |
 
-La première priorité consiste à voir l’espace occupé avant d’effacer quoi que ce soit. La future carte des dossiers sera distincte du nettoyage définitif des caches de la 5.7.
+La [carte des dossiers](https://github.com/mathmart-AI/Sentinel/wiki/Stockage) utilise des actions distinctes du nettoyage définitif des caches. La page [Applications](https://github.com/mathmart-AI/Sentinel/wiki/Applications) propose un aperçu des réparations et désinstallations possibles.
 
 **Faut-il HWiNFO ?** Non pour le moniteur de base prévu. Les températures CPU/GPU, la ventilation et la puissance dépendent des capteurs et des fournisseurs. HWiNFO reste une piste facultative, pas une dépendance obligatoire. [Décisions et limites](https://github.com/mathmart-AI/Sentinel/blob/main/docs/moniteur.md).
 

@@ -2,7 +2,10 @@
 
 - [Accueil](https://github.com/mathmart-AI/Sentinel/wiki)
 - [Installer et mettre à jour](https://github.com/mathmart-AI/Sentinel/wiki/Installation)
+- [Tester Sentinel 6.0 sur PC](https://github.com/mathmart-AI/Sentinel/wiki/Verifier-la-6-0)
 - [Diagnostiquer un problème](https://github.com/mathmart-AI/Sentinel/wiki/Diagnostic)
+- [Stockage et entretien](https://github.com/mathmart-AI/Sentinel/wiki/Stockage)
+- [Applications](https://github.com/mathmart-AI/Sentinel/wiki/Applications)
 - [Calendrier et fonctionnalités](https://github.com/mathmart-AI/Sentinel/wiki/Calendrier)
 
 **Liens utiles**
