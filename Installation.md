@@ -9,6 +9,14 @@
 3. Fermer Sentinel si nécessaire, installer puis cocher l’ouverture de Sentinel à la fin de l’assistant. Le Setup seul ne lance aucun nettoyage.
 4. Lancer **Vue d’ensemble → Lancer le bilan**. Une autorisation Windows permet de réutiliser les droits pendant la session. Si elle est refusée, les fonctions disponibles en lecture restent accessibles.
 
+## Apparence
+
+Depuis la [6.0.1](https://github.com/mathmart-AI/Sentinel/releases/tag/v6.0.1), en bas du menu à gauche, ouvrez **Thème**. Choisissez **Clair**, **Sombre** ou **Système** pour suivre la préférence des applications Windows. Le choix reste local et ne change ni les paramètres de Windows ni les profils de maintenance.
+
+Sur [mathmart.ch](https://mathmart.ch/sentinel/), le sélecteur **Thème** se trouve en haut de page. Son choix est indépendant de l’application et conservé dans ce navigateur si le stockage local est autorisé.
+
+Le Setup et le ZIP sont l’édition complète. Le paquet Microsoft Store de diagnostic, préparé séparément, ne fait pas partie de cette distribution.
+
 ## Trois mécanismes différents
 
 | Que mettre à jour ? | Quand ? | Action |
