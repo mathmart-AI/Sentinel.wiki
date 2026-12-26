@@ -4,6 +4,8 @@
 
 ## Première installation
 
+**Édition GitHub 6.1.0** · [Setup Windows x64](https://github.com/mathmart-AI/Sentinel/releases/download/v6.1.0/Sentinel-Setup-6.1.0-x64.exe) · [ZIP avec le même Setup](https://github.com/mathmart-AI/Sentinel/releases/download/v6.1.0/Sentinel-6.1.0-Windows-x64.zip) · [Guide de test sur PC](https://github.com/mathmart-AI/Sentinel/wiki/Verifier-la-6-1). La distribution du diagnostic Microsoft Store est séparée.
+
 1. Depuis la [dernière version stable](https://github.com/mathmart-AI/Sentinel/releases/latest), ouvrir **Assets** et choisir **Sentinel-Setup-X.Y.Z-x64.exe**. Le ZIP Windows contient ce même installateur : extraire d’abord le ZIP. Les liens *Source code* ne contiennent pas le Setup.
 2. Comparer le résultat de `Get-FileHash .\Sentinel-Setup-X.Y.Z-x64.exe -Algorithm SHA256` avec **SHA256SUMS.txt** en remplaçant X.Y.Z par la version téléchargée. En cas de différence arrêter. La provenance GitHub est distincte d’une signature de l’éditeur Windows : Windows peut indiquer « Éditeur inconnu ». Ne pas désactiver les protections.
 3. Fermer Sentinel si nécessaire, installer puis cocher l’ouverture de Sentinel à la fin de l’assistant. Le Setup seul ne lance aucun nettoyage.

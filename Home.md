@@ -8,7 +8,7 @@ Welcome to the Sentinel wiki!
 | --- | --- |
 | Installer le Setup ou passer à la dernière version | [Installation et mises à jour](https://github.com/mathmart-AI/Sentinel/wiki/Installation) |
 | Activer le mode sombre ou suivre le thème de Windows | [Choisir le thème](https://github.com/mathmart-AI/Sentinel/wiki/Installation#apparence) |
-| Vérifier une mise à niveau sur Windows 10 ou 11 | [Tester la 6.0.1 sur votre PC](https://github.com/mathmart-AI/Sentinel/wiki/Verifier-la-6-0) |
+| Tester la 6.1 sur Windows 10 ou 11 | [Moniteur, essais A/B, jeux et caches](https://github.com/mathmart-AI/Sentinel/wiki/Verifier-la-6-1) |
 | Comprendre une alerte, retrouver les journaux ou annuler un profil | [Diagnostic et dépannage](https://github.com/mathmart-AI/Sentinel/wiki/Diagnostic) |
 | Mesurer les dossiers, comparer des doublons ou nettoyer des caches | [Stockage et entretien](https://github.com/mathmart-AI/Sentinel/wiki/Stockage) |
 | Voir les logiciels installés ou retirer des produits compatibles | [Applications](https://github.com/mathmart-AI/Sentinel/wiki/Applications) |
